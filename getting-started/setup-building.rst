@@ -239,6 +239,13 @@ CPython, as well as some of its modules (for example, ``zlib``).
       Either build it from sources or install this package from
       https://deb.sury.org.
 
+.. tab:: Homebrew
+
+      On Linux systems with Homebrew_ installed, you can install the build
+      dependencies using the ``Misc/Brewfile`` in the CPython repository::
+
+         $ brew bundle --file=Misc/Brewfile
+         
 .. tab:: macOS
 
    For **macOS systems** (versions 10.9+),
